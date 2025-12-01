@@ -1,0 +1,165 @@
+{
+  "identifier" : "Configuration",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "remove_ads",
+      "localizations" : [
+        {
+          "description" : "Remove all advertisements",
+          "displayName" : "Remove Ads",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "remove_ads",
+      "referenceName" : "Remove Ads",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "premium_bundle",
+      "localizations" : [
+        {
+          "description" : "Premium bundle with all power-ups and no ads",
+          "displayName" : "Premium Bundle",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "premium_bundle",
+      "referenceName" : "Premium Bundle",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "extra_time",
+      "localizations" : [
+        {
+          "description" : "3 extra time power-ups",
+          "displayName" : "Extra Time Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "extra_time",
+      "referenceName" : "Extra Time",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "shuffle_pack",
+      "localizations" : [
+        {
+          "description" : "5 shuffle power-ups",
+          "displayName" : "Shuffle Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "shuffle_pack",
+      "referenceName" : "Shuffle Pack",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "hint_pack",
+      "localizations" : [
+        {
+          "description" : "10 hint power-ups",
+          "displayName" : "Hint Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "hint_pack",
+      "referenceName" : "Hint Pack",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "color_bomb",
+      "localizations" : [
+        {
+          "description" : "3 color bomb power-ups",
+          "displayName" : "Color Bomb Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "color_bomb",
+      "referenceName" : "Color Bomb",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "freeze_time",
+      "localizations" : [
+        {
+          "description" : "3 freeze time power-ups",
+          "displayName" : "Freeze Time Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "freeze_time",
+      "referenceName" : "Freeze Time",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "coins_500",
+      "localizations" : [
+        {
+          "description" : "500 coins",
+          "displayName" : "500 Coins",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "coins_500",
+      "referenceName" : "500 Coins",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "coins_1500",
+      "localizations" : [
+        {
+          "description" : "1500 coins",
+          "displayName" : "1500 Coins",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "coins_1500",
+      "referenceName" : "1500 Coins",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "7.99",
+      "familyShareable" : false,
+      "internalID" : "coins_5000",
+      "localizations" : [
+        {
+          "description" : "5000 coins",
+          "displayName" : "5000 Coins",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "coins_5000",
+      "referenceName" : "5000 Coins",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,32 @@
+name: color_clash_puzzle
+description: "A colorful match-3 puzzle game with AI opponent mode."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  uuid: ^4.5.1
+  flutter_animate: ^4.5.2
+  confetti: ^0.7.0
+  audioplayers: ^6.1.0
+  in_app_purchase: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
